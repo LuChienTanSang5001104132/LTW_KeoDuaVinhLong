@@ -1,0 +1,335 @@
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.exe
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.pdb
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.exe
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.pdb
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+D:\Lap_trinh_Win\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+C:\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.exe
+C:\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.pdb
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.exe
+C:\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.pdb
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.exe
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\bin\Debug\KhuyenMai.pdb
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.frmSanPham.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.exe
+C:\Users\luchi\Downloads\KhuyenMai\KhuyenMai\obj\Debug\KhuyenMai.pdb
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\bin\Debug\KhuyenMai.exe
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\bin\Debug\KhuyenMai.pdb
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmSanPham.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.exe
+C:\Users\luchi\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.pdb
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.txtHoTenKH.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmNhaCungCap.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmQuenMatKhau.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmSanPham.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.exe
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.pdb
+C:\Users\THIEN NHAN\Downloads\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmBanHang.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmBanHang.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmNhaCungCap.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmQuenMatKhau.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmSanPham.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.exe
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.pdb
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\KhuyenMai.exe
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\KhuyenMai.pdb
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmNhanViencs.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\EnvDTE.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\stdole.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmInHoaDon.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.csproj.Up2Date
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmInNhanVien.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\PhieuNhapHang.frmPhieuNH.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.frmPrinter.resources
+C:\Users\luchi\Downloads\SuaDoi\DoAn\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\KhuyenMai.exe
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\KhuyenMai.pdb
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\EnvDTE.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\stdole.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmBanHang.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmInHoaDon.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmInNhanVien.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmKhuyenMai.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmNhaCungCap.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmNhanViencs.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\PhieuNhapHang.frmPhieuNH.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmPrinter.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmQuenMatKhau.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmSanPham.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.Up2Date
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.exe
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.pdb
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+C:\Users\TRAN\Downloads\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmQLBanHang.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\KhuyenMai.exe.config
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\KhuyenMai.exe
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\KhuyenMai.pdb
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\EnvDTE.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\stdole.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.AssemblyReference.cache
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmHoaDon.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmInHoaDon.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmInNhanVien.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmKhachHang.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmLoaiSP.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmLogin.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmNhaCungCap.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmNhanViencs.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmPhanQuyen.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\PhieuNhapHang.frmPhieuNH.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmPrinter.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmQuenMatKhau.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.frmSanPham.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\Gioithieuthanhvien.FromGioiThieu.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\FromMain.Frommain.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.Properties.Resources.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.GenerateResource.cache
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.CoreCompileInputs.cache
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.csproj.Up2Date
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.exe
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.pdb
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.ChartThongKe.resources
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.exe.config
+D:\DoAnLTW\DoAn (1)\KhuyenMai\obj\Debug\KhuyenMai.Form1.resources
